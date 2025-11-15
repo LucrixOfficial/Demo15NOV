@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    width;
+}
+
+.head{
+    height: 50px;
+    margin-top: 10px;
+    font-size: 25px;
+}
+
+.navbar{
+    padding: 15px 0;
+    height: 50px;
+    text-align: center;
+}
+
+.navbar a{
+    margin: 0 50px;
+    font-size: 30px;
+    text-decoration: none;
+    color:tomato;
+    font-weight: bold;
+}
+
+
+main{
+    height: 150px;
+}
+
+.home{
+    float: right;
+    width: 250px;
+    height: 50px;
+}
+
+.contact{
+    float: right;
+    width: 250px;
+    height: 50px;
+}
+
+.about{
+    float: right;
+    width: 250px;
+    height: 50px;
+}
+
+.img1{
+    width: 750px;
+}
+
+.img2{
+    width: 300px;
+}
+
+.text{
+    width: 600px;
+    float: right;
+}
+
+.img3{
+    width: 300px;
+    float: right;
+}
+
+.footer{
+    height: 50px;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+}
